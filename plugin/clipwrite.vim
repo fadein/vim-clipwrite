@@ -7,7 +7,7 @@
 "               *Written with the assistance of Claude Opus 5.5*
 " Version:      1.0
 " License:      Vim License
-" Source:		http://www.vim.org/scripts/script.php?script_id=TBD
+" Source:		http://www.vim.org/scripts/script.php?script_id=6237
 " GitHub:       https://github.com/fadein/vim-clipwrite.git
 " ==========================================================================
 
